@@ -4,7 +4,7 @@ Welcome to the DC Motor Control Library designed for the Raspberry Pi 4 with Pyt
 
 # Introductory Concepts
 
-PID Control: The library incorporates PID (Proportional-Integral-Derivative) for conrolling position. PID controllers use feedback from encoders to adjust motor commands dynamically, ensuring stable and accurate motor control, particularly under varying load conditions. These parameters can be optimized for specific motor loads (e.g. connecting motor to wheel subject to heavy load).
+PID Control: The library incorporates PID (Proportional-Integral-Derivative) for controlling position. PID controllers use feedback from encoders to adjust motor commands dynamically, ensuring stable and accurate motor control, particularly under varying load conditions. These parameters can be optimized for specific motor loads (e.g. connecting motor to wheel subject to heavy load).
 
 Pulse Width Modulation (PWM): PWM is an effective way to control motor speed and direction by varying the width of the pulses, enabling precise adjustments in motor operations. PWM varies the intensity of the voltage to the motor. 
 
